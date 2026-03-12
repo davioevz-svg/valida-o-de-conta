@@ -1,0 +1,127 @@
+ @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #3b5bdb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #f8f9fa;
+    padding: 30px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 520px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.header-form {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+h2 { color: #212529; font-size: 22px; }
+
+.icon-box {
+    background-color: #3b5bdb;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 4px;
+}
+
+.row { display: flex; gap: 15px; }
+
+.control { flex: 1; margin-bottom: 12px; }
+
+.control label, .gender-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #212529; 
+    margin-bottom: 4px;
+}
+
+.input-area { position: relative; display: flex; align-items: center; }
+
+.input-area input {
+    width: 100%;
+    padding: 10px 35px 10px 12px;
+    border: 1.5px solid #dee2e6;
+    border-radius: 5px;
+    outline: none;
+    font-size: 13px;
+    color: #212529;
+}
+
+.input-area i { position: absolute; right: 12px; color: #adb5bd; }
+
+.btn-eye { cursor: pointer; }
+.btn-eye:hover { color: #3b5bdb; }
+
+small { color: #fa5252; font-size: 10px; font-weight: 500; visibility: hidden; }
+
+/* Estilo de Erro */
+.control.error input { border-color: #fa5252; }
+.control.error small { visibility: visible; }
+
+.gender-container { margin-bottom: 15px; }
+.gender-inputs { display: flex; gap: 15px; font-size: 13px; color: #495057; margin-top: 5px; }
+.gender-inputs label { font-weight: 400; cursor: pointer; color: #212529; }
+#gender-error { visibility: hidden; color: #fa5252; }
+
+button {
+    width: 100%;
+    background-color: #3b5bdb;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover { background-color: #314dc7; }
+
+/* OVERLAY ESTILOS */
+.overlay {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: white;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+.loader {
+    border: 5px solid #f3f3f3;
+    border-top: 5px solid #3b5bdb;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin { 100% { transform: rotate(360deg); } }
+
+.success-message { display: none; text-align: center; padding: 20px; }
+.success-message i { font-size: 50px; color: #40c057; margin-bottom: 10px; }
+.success-message p { font-weight: 600; margin-bottom: 20px; }
+.btn-reload { background-color: #212529; width: auto; padding: 10px 25px; }
